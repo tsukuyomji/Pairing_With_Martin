@@ -57,11 +57,16 @@ It returns True
 """
 includes_todo("#TODO") #=> True
 
+"""
+Given a sentence with the #TODO tag
+It returns True
+"""
+includes_todo("This is an #TODO example of a todo") #=> True
 
 """
 Given a string with the word #todo
 It return False
 """
-includes_todo("This is #todo not is #EHFEUIE valid todo")
+includes_todo("This is #todo not is #EHFEUIE valid todo") #=> False
 
 ```
